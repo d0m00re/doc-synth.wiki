@@ -4,7 +4,7 @@ smith : nom d'utilisateur
 
 **x** : mot de passe stockes dans le fichier /etc/shadow
 
-**561** :  numero d'id de l'utilisateur (genrate by adduser)
+**561** :  numero d'id de l'utilisateur (genrate by adduser) (uid)
 
 **561** : numero d'id de groupe
 
