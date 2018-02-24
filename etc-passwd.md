@@ -1,6 +1,7 @@
 # Fichier contenant les mots de passes
 ## smithj:x:561:561:Joe Smith:/home/smithj:/bin/bash
-smith : nom d'utilisateur
+
+**smith** : nom d'utilisateur
 
 **x** : mot de passe stockes dans le fichier /etc/shadow
 
