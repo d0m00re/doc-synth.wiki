@@ -4,4 +4,4 @@
 
 **Output** : packet sortant
 
-**Forward** : paquet redirect
+**Forward** : packet redirect
